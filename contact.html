@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>SAFARI - Contact</title>
+</head>
+<body>
+    <!-- Shared header and Flexbox navigation menu across all pages -->
+    <header>
+        <div class="site-branding">
+            <h1><i class="fa-solid fa-paw" aria-hidden="true"></i> The Savanna Safari</h1>
+        </div>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+                <li><a href="https://www.worldwildlife.org" target="_blank" rel="noopener">WWF (External)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main content area with booking inquiry form and safari office details -->
+    <main>
+        <h2>Plan Your Safari Adventure</h2>
+        <p class="intro-text">
+            Ready to experience the African Savanna in person? Complete the inquiry form below and our safari specialists will help tailor an itinerary to your travel dates and interests.
+        </p>
+
+        <!-- Two-column layout for contact form and office details -->
+        <div class="contact-wrapper">
+            <section class="contact-card">
+                <h3>Booking Inquiry Form</h3>
+                <form action="#" method="post" class="safari-form">
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="full-name" placeholder="Jane Doe" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+
+                    <label for="destination">Preferred Destination:</label>
+                    <select id="destination" name="destination">
+                        <option value="serengeti">Serengeti National Park</option>
+                        <option value="maasai-mara">Maasai Mara Reserve</option>
+                        <option value="kruger">Kruger National Park</option>
+                        <option value="okavango">Okavango Delta</option>
+                        <option value="amboseli">Amboseli National Park</option>
+                    </select>
+
+                    <label for="travel-month">Estimated Travel Month:</label>
+                    <input type="month" id="travel-month" name="travel-month">
+
+                    <label for="message">Questions or Group Details:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your group size, budget, or wildlife interests..."></textarea>
+
+                    <button type="submit" class="submit-btn">Send Inquiry</button>
+                </form>
+            </section>
+
+            <section class="contact-card">
+                <h3>Safari Office &amp; FAQs</h3>
+                <p><strong>Headquarters:</strong><br>450 Savanna Way, Suite 200<br>Nairobi, Kenya</p>
+                <p><strong>Phone:</strong> +254 700 123 456</p>
+                <p><strong>Email:</strong> bookings@savannasafari.example.com</p>
+                <p><strong>Office Hours:</strong> Monday – Friday, 8:00 AM – 6:00 PM EAT</p>
+
+                <h4>Frequently Asked Questions</h4>
+                <p>
+                    <strong>How far in advance should I book?</strong><br>
+                    For peak migration months (July–October), we recommend booking 6 to 9 months ahead to secure preferred lodges.
+                </p>
+                <p>
+                    <strong>Are guided game drives included?</strong><br>
+                    Yes, all multi-day itineraries include certified local guides and 4x4 open-roof safari vehicles.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <footer>&copy; Copyright 2026 Michael M Mulwa</footer>
+</body>
+</html>
